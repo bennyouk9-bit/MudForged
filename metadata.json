@@ -1,0 +1,6 @@
+{
+  "name": "Mudforged",
+  "description": "Collect mud balls to grow stronger and evolve through eight frog transformations in a 2D swamp arena.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
